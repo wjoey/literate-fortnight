@@ -15,11 +15,14 @@
 
 **方式一：本地目录（开发/预览）**
 
-在 DSH 里 **插件** → **添加插件** → 选择本文件夹，或：
+复制下面这段到终端执行，它会克隆到 `~/literate-fortnight` 并打印出可直接复制的安装命令：
 
-```js
-plugin_manager({ action: 'install_bundle', target: '<这个目录的绝对路径>' })
+```bash
+git clone https://github.com/wjoey/literate-fortnight.git ~/literate-fortnight && \
+echo "plugin_manager({ action: 'install_bundle', target: '$HOME/literate-fortnight' })"
 ```
+
+把打印出来的那行命令复制到 DSH 里执行即可（`$HOME` 已自动替换成你的真实路径）。不想用命令行，也可以在 DSH 里 **插件** → **添加插件** → 选择 `~/literate-fortnight` 文件夹。
 
 **方式二：npm（发布后一键装）**
 
