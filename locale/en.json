@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Skin gallery",
+    "description": "Restyles the Web interface. Click the skin chip in the bottom-right corner to open a menu and switch back to the stock look or pick a bundled theme. Includes \"Yuniang · Deep sea\": blue-white sea palette, a rotating whale-girl backdrop, and Bilibili-pink accents. Choosing the stock skin removes every rule and the decoration layer, leaving no residue.",
+    "detail": "docs/DETAIL.md"
+  }
+}

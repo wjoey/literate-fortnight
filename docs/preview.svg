@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="亮色与暗色两套皮肤并排">
+  <defs>
+    <linearGradient id="lightBg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#8FAECF"/>
+      <stop offset="1" stop-color="#E8F4FD"/>
+    </linearGradient>
+    <linearGradient id="darkBg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#0B1A2C"/>
+      <stop offset="1" stop-color="#010409"/>
+    </linearGradient>
+    <linearGradient id="whale" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3E7BD6"/>
+      <stop offset="1" stop-color="#1B3F86"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="300" fill="#F4F8FC"/>
+
+  <g>
+    <rect x="24" y="28" width="286" height="244" rx="18" fill="url(#lightBg)"/>
+    <rect x="24" y="28" width="286" height="244" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity="0.7"/>
+    <rect x="48" y="56" width="238" height="130" rx="12" fill="#FFFFFF" fill-opacity="0.72"/>
+    <rect x="70" y="78" width="150" height="9" rx="4.5" fill="#22456B" fill-opacity="0.5"/>
+    <rect x="70" y="98" width="112" height="9" rx="4.5" fill="#22456B" fill-opacity="0.32"/>
+    <rect x="48" y="204" width="238" height="40" rx="12" fill="#FFFFFF" fill-opacity="0.82"/>
+    <rect x="250" y="212" width="26" height="24" rx="7" fill="#00A1D6"/>
+    <g transform="translate(196 118) scale(0.44)">
+      <path d="M62 150 C62 120 96 104 132 107 C168 110 193 128 199 150 C193 169 162 180 128 178 C94 176 66 169 62 150 Z" fill="url(#whale)" opacity="0.5"/>
+      <path d="M197 149 C212 137 226 131 234 136 C231 149 222 157 209 161 Z" fill="url(#whale)" opacity="0.5"/>
+      <circle cx="96" cy="142" r="6" fill="#FFFFFF" opacity="0.7"/>
+    </g>
+    <circle cx="262" cy="240" r="14" fill="#00A1D6"/>
+  </g>
+
+  <g>
+    <rect x="330" y="28" width="286" height="244" rx="18" fill="url(#darkBg)"/>
+    <rect x="330" y="28" width="286" height="244" rx="18" fill="none" stroke="#5FB8EC" stroke-opacity="0.25"/>
+    <rect x="354" y="56" width="238" height="130" rx="12" fill="#0E2138" fill-opacity="0.9" stroke="#5FB8EC" stroke-opacity="0.18"/>
+    <rect x="376" y="78" width="150" height="9" rx="4.5" fill="#D7E6F5" fill-opacity="0.65"/>
+    <rect x="376" y="98" width="112" height="9" rx="4.5" fill="#D7E6F5" fill-opacity="0.4"/>
+    <rect x="354" y="204" width="238" height="40" rx="12" fill="#122A44" stroke="#5FB8EC" stroke-opacity="0.2"/>
+    <rect x="556" y="212" width="26" height="24" rx="7" fill="#FB7299"/>
+    <g transform="translate(502 118) scale(0.44)">
+      <path d="M62 150 C62 120 96 104 132 107 C168 110 193 128 199 150 C193 169 162 180 128 178 C94 176 66 169 62 150 Z" fill="#6FB7F0" opacity="0.4"/>
+      <path d="M197 149 C212 137 226 131 234 136 C231 149 222 157 209 161 Z" fill="#6FB7F0" opacity="0.4"/>
+      <circle cx="96" cy="142" r="6" fill="#FFFFFF" opacity="0.6"/>
+    </g>
+    <circle cx="568" cy="240" r="14" fill="#FB7299"/>
+  </g>
+</svg>
