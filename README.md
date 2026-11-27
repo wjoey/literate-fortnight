@@ -27,26 +27,9 @@ plugin_manager({ action: 'install_bundle', target: '<这个目录的绝对路径
 - **默认皮肤**：关掉所有装饰，回到原版
 - **鱼娘 · 深海**：蓝白海面 + 鲸鱼娘轮播
 
-按钮上会显示当前深浅色的图标（☀ / 🌙 / 🌓）。皮肤选择存在 `localStorage` 的 `dsh-skin-gallery.active` 里，刷新后保持。
+按钮上会显示当前深浅色的图标（☀ / 🌙 / 🌓）
 
-## 加一套新皮肤
 
-皮肤全部登记在 `client.js` 顶部的 `SKINS` 数组里：
-
-```js
-const SKINS = [
-  { id: 'default', name: '默认皮肤', desc: '不带任何装饰的原版界面' },
-  { id: 'yuniang', name: '鱼娘 · 深海', desc: '蓝白海面 + 鲸鱼娘轮播', own: true },
-];
-```
-
-加一套新皮肤需要三步：
-
-1. 往 `SKINS` 里加一条：`{ id: 'sakura', name: '樱花 · 春日', desc: '...' }`
-2. 写它的 CSS，所有选择器统一以 `html[data-dsh-skin='sakura']` 开头
-3. 如果需要挂载装饰组件，在 `SkinMenu` 的 `showDeco` 判断里复用现有的挂载逻辑
-
-菜单是按 `SKINS` 自动渲染的，不用改 UI。
 
 ## 文件
 
