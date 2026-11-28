@@ -24,11 +24,8 @@ echo "plugin_manager({ action: 'install_bundle', target: '$HOME/literate-fortnig
 
 把打印出来的那行命令复制到 DSH 里执行即可（`$HOME` 已自动替换成你的真实路径）。不想用命令行，也可以在 DSH 里 **插件** → **添加插件** → 选择 `~/literate-fortnight` 文件夹。
 
-**方式二：npm（发布后一键装）**
 
-发布到 npm 后，在 **插件** → **添加插件** 里输入包名 `dsh-skin-gallery` 即可安装。
-
-**方式三：GitHub Release（手动）**
+**方式二：GitHub Release（手动）**
 
 下载仓库 Release 里的 `dsh-skin-gallery-<版本>.zip`，解压后，在 **插件** → **添加插件** → 选择解压出来的文件夹。
 
